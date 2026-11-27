@@ -10,9 +10,9 @@ export default function App() {
       <SafeAreaView style={styles.screen}>
         <StatusBar style="dark" />
         {/* 3 de 10 partes: 30 % del espacio disponible dentro del área segura. */}
-        <View style={styles.header}><CompanyHeader /></View>
+        <View style={styles.encabezado}><CompanyHeader /></View>
         {/* 7 de 10 partes: 70 %. La lista se desplaza dentro de esta sección. */}
-        <View style={styles.employees}><EmployeeList /></View>
+        <View style={styles.empleados}><EmployeeList /></View>
       </SafeAreaView>
     </SafeAreaProvider>
   );
@@ -20,6 +20,6 @@ export default function App() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: '#eff6ff' },
-  header: { flex: 3, flexBasis: 0, minHeight: 0 },
-  employees: { flex: 7, flexBasis: 0, minHeight: 0 },
+  encabezado: { flex: 3, flexBasis: 0, minHeight: 0 },
+  empleados: { flex: 7, flexBasis: 0, minHeight: 0 },
 });
